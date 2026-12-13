@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestro viaje a CDMX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Nuestro viaje a CDMX ✈️</h1>
+    <p class="fechas">9 al 13 de septiembre de 2027</p>
+    <div id="cuenta">
+      <div><span id="dias">0</span><small>días</small></div>
+      <div><span id="horas">0</span><small>horas</small></div>
+      <div><span id="minutos">0</span><small>min</small></div>
+      <div><span id="segundos">0</span><small>seg</small></div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#itinerario">Itinerario</a>
+    <a href="#costos">Costos</a>
+    <a href="#airbnb">Hospedaje</a>
+    <a href="#salidas">Salidas</a>
+  </nav>
+
+  <main>
+    <section id="itinerario">
+      <h2>Itinerario 🗺️</h2>
+      <div class="tabs" id="tabs"></div>
+
+      <div class="dia activo" id="dia-0">
+        <h3>Jueves 9 · Llegada + Roma Norte</h3>
+        <ul>
+          <li>Llegada a CDMX y traslado al hospedaje</li>
+          <li>Panadería Rosetta</li>
+          <li>Casa Galleta (San Luis Potosí 175)</li>
+          <li>Photobooth: Cabinette (Pasaje El Parián) o Photoculto (Querétaro 117)</li>
+          <li>Cyan (Colima 184) y Sarelly (Mérida 83)</li>
+          <li>Fotos en Plaza Río de Janeiro  🍓</li>
+          <li>Cena ligera y dormir temprano</li>
+        </ul>
+      </div>
+
+      <div class="dia" id="dia-1">
+        <h3>Viernes 10 · Teotihuacán 🔺</h3>
+        <ul>
+          <li>Salir muy temprano a las pirámides</li>
+          <li>Llevar agua, gorra, bloqueador, calzado cómodo, abanico, efectivo e identificación</li>
+          <li>Entrada nacional aprox. $105 por persona (verificar precio)</li>
+          <li>Tour local opcional: $1,000–$2,000</li>
+          <li>Regreso a media tarde, comida y descanso</li>
+          <li>Opcional en la noche: Acuario Michin</li>
+        </ul>
+      </div>
+
+      <div class="dia" id="dia-2">
+        <h3>Sábado 11 · Centro + Concierto 🎤</h3>
+        <ul>
+          <li>Mañana tranquila, sin madrugar</li>
+          <li>Café temático de Chalino Sánchez (probar "Nieves de Enero")</li>
+          <li>Paseo por Bellas Artes / Alameda</li>
+          <li>Museos gratis: Estanquillo, Archivo de la Fotografía o Telégrafo</li>
+          <li>Comida temprano y regreso a arreglarse</li>
+          <li><strong>Concierto 20:00 · Palacio de los Deportes · B7, fila E, asientos 10 y 11</strong></li>
+        </ul>
+      </div>
+
+      <div class="dia" id="dia-3">
+  <h3>Domingo 12 · Chapultepec + ARTZ Pedregal 🏛️🏎️</h3>
+  <ul>
+    <li><strong>Mañana:</strong> museos gratis en domingo (máximo 1 o 2): Antropología, Tamayo, Arte Moderno o Castillo de Chapultepec</li>
+    <li>Opcional: Museo del Ajolote "Anfibium"</li>
+    <li>Comida</li>
+    <li><strong>Tarde · ARTZ Pedregal:</strong> simuladores de carreras tipo F1 (GSM), desde $200 por persona</li>
+    <li><strong>K1 Speed:</strong> go karts, desde $450 por persona 🏁</li>
+    <li>Regreso al hospedaje y a empacar para mañana</li>
+  </ul>
+</div>
+
+      <div class="dia" id="dia-4">
+  <h3>Lunes 13 · Basílica + Regreso 🧳</h3>
+  <ul>
+    <li>Desayuno tranquilo y check-out con maletas listas</li>
+    <li><strong>Mañana · Basílica de Guadalupe</strong> ⛪ (entrada gratis)</li>
+    <li>Opcional: subir al Cerro del Tepeyac para ver la vista</li>
+    <li>Regreso por maletas y salida al aeropuerto</li>
+    <li>Vuelo de regreso (horario por definir)</li>
+  </ul>
+</div>
+    </section>
+
+    <section id="costos">
+      <h2>Costos 💸</h2>
+      <p class="nota">Puedes editar los montos. El total se calcula solo.</p>
+      <table>
+        <thead>
+          <tr><th>Concepto</th><th>Monto (MXN)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Vuelo SLW ↔ MEX (2 personas)</td>
+            <td><input type="number" class="costo" value="5976"></td>
+          </tr>
+          <tr>
+            <td>Hospedaje (4 noches)</td>
+            <td><input type="number" class="costo" id="costo-hospedaje" value="3025"></td>
+          </tr>
+          <tr>
+            <td>Traslados locales</td>
+            <td><input type="number" class="costo" value="1000"></td>
+          </tr>
+          <tr>
+            <td>Simuladores GSM + K1 Speed (2 personas)</td>
+            <td><input type="number" class="costo" value="1300"></td>
+          </tr>
+          <tr>
+            <td>Teotihuacán (2 entradas)</td>
+            <td><input type="number" class="costo" value="210"></td>
+          </tr>
+          <tr>
+            <td>Comida y antojos</td>
+            <td><input type="number" class="costo" value="4000"></td>
+          </tr>
+          <tr>
+            <td>Traslado a la Basílica (Uber ida y vuelta)</td>
+            <td><input type="number" class="costo" value="200"></td>
+         </tr>
+          <tr>
+            <td>Actividades extra (tour, Michin, etc.)</td>
+            <td><input type="number" class="costo" value="1000"></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr><td>Total</td><td id="total">$0</td></tr>
+          <tr><td>Presupuesto</td><td>$20,000</td></tr>
+          <tr><td>Sobran</td><td id="sobra">$0</td></tr>
+        </tfoot>
+      </table>
+      <p class="nota">⚠️ Precios estimados. Reconfirmar antes de pagar; nada está reservado todavía.</p>
+    </section>
+
+    <section id="airbnb">
+      <h2>Dónde nos quedamos 🏡</h2>
+      <p class="nota">Elige una opción y el costo se actualiza arriba:</p>
+      <select id="selector-airbnb">
+        <option value="3025">Cabaña en Iztacalco (~$3,025)</option>
+        <option value="4148">Estudio Balbuena 3 (~$4,148)</option>
+      </select>
+
+      <div class="dia">
+        <h3>Cabaña en Iztacalco</h3>
+        <ul>
+          <li>Cama matrimonial + sofá cama</li>
+          <li>Cerca del Palacio de los Deportes</li>
+          <li>~$3,025 por 4 noches (estimado)</li>
+        </ul>
+      </div>
+      <div class="dia">
+        <h3>Estudio Balbuena 3</h3>
+        <ul>
+          <li>Cama matrimonial + individual, baño privado</li>
+          <li>Cerca del Palacio de los Deportes</li>
+          <li>~$4,148 por 4 noches (estimado)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="salidas">
+      <h2>Salidas y transporte 🛫</h2>
+      <div class="dia">
+        <h3>Ida · Jueves 9</h3>
+        <p>Saltillo (SLW) → CDMX (MEX) · Aeroméxico Connect · salida 10:35</p>
+      </div>
+      <div class="dia">
+        <h3>Vuelta · Lunes 13</h3>
+        <p>CDMX (MEX) → Saltillo (SLW) · horario por definir</p>
+      </div>
+      <div class="dia">
+        <h3>Concierto 🎤</h3>
+        <p>Sábado 11, 20:00 · Palacio de los Deportes<br>Sección B7, fila E, asientos 10 y 11</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hecho con mucho estres 💛</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
